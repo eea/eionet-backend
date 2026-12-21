@@ -16,7 +16,7 @@ RUN ./bin/pip install -r requirements.txt -c constraints.txt \
     && mkdir -p $LDAP_DISK_STORAGE \
     && chown -R plone:plone $LDAP_DISK_STORAGE \
     && find /app -not -user plone -exec chown plone:plone {} \+ \
-    && mkdir -p /plone/instance/var/ldapdump
+    && mkdir -p /data/ldapdump
 
 # yafowil.plone 5 finds a widget's JS/CSS by its installed distribution name,
 # read from the .dist-info folder. The yafowil.widget.dict and .array wheels
