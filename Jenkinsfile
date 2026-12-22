@@ -7,7 +7,7 @@ pipeline {
   environment {
     IMAGE_NAME = "eeacms/eionet-backend"
     GIT_NAME = "eionet-backend"
-    SONARQUBE_TAG = ''
+    SONARQUBE_TAG = 'www.eionet.europa.eu'
     SONARQUBE_TAG_DEMO = ''
     // devel image built from develop/ and pushed as :latest on master; empty: none
     DEVEL_IMAGE = ''
