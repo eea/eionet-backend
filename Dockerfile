@@ -11,6 +11,7 @@ ENV TYPE=classic \
 COPY requirements.txt constraints.txt /app/
 COPY etc/package-includes/ /app/etc/package-includes/
 COPY scripts/eionet.json scripts/setup_tools.py scripts/dump_ldap.py /app/scripts/
+COPY scripts/eionet-entrypoint.sh /app/
 
 RUN ./bin/pip install -r requirements.txt -c constraints.txt \
     && mkdir -p $LDAP_DISK_STORAGE \
@@ -33,3 +34,6 @@ RUN cd /app/lib/python3.12/site-packages \
 COPY scripts/yafowil_inline_icons.py /tmp/
 RUN ./bin/python /tmp/yafowil_inline_icons.py /app/lib/python3.12/site-packages \
     && rm /tmp/yafowil_inline_icons.py
+
+ENTRYPOINT ["/app/eionet-entrypoint.sh"]
+CMD ["start"]
