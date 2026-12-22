@@ -28,6 +28,8 @@ jobs:
         continue-on-error: true
         uses: dortort/betterleaks-action@v0.1.0
         with:
+          # betterleaks 2.x drops the flags this action passes (--report-format)
+          version: 1.10.0
           github-token: ${{ secrets.GITHUB_TOKEN }}
           scan-mode: dir
           scan-path: .
