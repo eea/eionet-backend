@@ -1,15 +1,34 @@
 # Changelog
 
-## Unreleased
+## 6.1.7-1 (2026-12-22)
 
 - Plone 6.1.7 (Plone security advisory 20261215)
+- Create LDAP_DISK_STORAGE at container start (eea.ldapadmin fails to start
+  without it when the countries download fails)
+- amd64 and arm64 images
+
+## 6.1.6-1 (2026-11-11)
+
+- Plone 6.1.6 (Plone security advisory 20261110)
+
+## 6.1.4-5 (2026-11-09)
+
 - Fix setup_tools.py failing without an admin user in the Zope root
+
+## 6.1.4-4 (2026-11-09)
+
 - eea.userseditor 3.2
 - Fix the LDAP dump failing on ldaps (CA bundle for python-ldap)
+
+## 6.1.4-3 (2026-11-06)
+
 - eea.ldapadmin 5.2, eea.userseditor 3.1
 - account tools directly in /eionet-account-tools, user details page at
   /user, /users/<uid> redirect, no /directory, /ldap-roles and
   /ldap-organisations
+
+## 6.1.4-2 (2026-11-06)
+
 - eea.ldapadmin 5.1: Plone 6 Classic UI templates (plain jQuery instead of
   RequireJS, jQuery 3 fixes, Plone 6 layout, Operations in the right column)
 - LDAP control panel: add/remove/move buttons of the attribute maps. The
